@@ -3,7 +3,7 @@
 Discover product association rules from transaction data using the **Apriori algorithm**.  
 This project uses the **Groceries dataset** from the `arules` package to uncover product combinations often bought together.
 
----
+
 
 ## 📌 Overview
 The **Market Basket Analysis** technique helps retailers identify product associations and improve cross-selling strategies.  
@@ -13,14 +13,14 @@ In this project:
 - Sort and filter rules based on lift, support, and confidence.
 - Visualize rules using **arulesViz**.
 
----
+
 
 ## 📂 Dataset
 **Source:** `arules` package – `Groceries` dataset.  
 - Contains 9,835 transactions from a real-world grocery store.
 - Sparse binary matrix format.
 
----
+
 
 ## 🛠️ Features Used
 - **Transactions**: Sets of items purchased together.
@@ -28,7 +28,7 @@ In this project:
 - **Confidence**: Likelihood that items are bought together.
 - **Lift**: Strength of the rule compared to random chance.
 
----
+
 
 ## 🧪 Steps & Methodology
 1. **Load Dataset** – Import Groceries transaction data.
@@ -41,7 +41,7 @@ In this project:
 5. **Visualization** – Create scatterplots, graphs, and grouped matrix plots.
 6. **Export** – Save rules to CSV for later analysis.
 
----
+
 
 ## 📊 Output
 - **CSV file**: `association_rules.csv` containing all generated rules.
@@ -50,7 +50,7 @@ In this project:
   - Network graph of associated items.
   - Grouped matrix of top rules.
 
----
+
 
 ## 💻 Requirements
 R ≥ 4.0  
@@ -59,7 +59,7 @@ Packages:
 install.packages(c("arules", "arulesViz", "tidyverse"))
 ```
 
----
+
 
 ## 🚀 Run the Project
 1. Clone the repo or copy the script.
@@ -70,7 +70,7 @@ install.packages(c("arules", "arulesViz", "tidyverse"))
 source("market_basket_analysis.R")
 ```
 
----
+
 
 ## 📌 Project Structure
 ```
@@ -80,12 +80,3 @@ market-basket-analysis/
 ├── README.md                  # Project documentation
 └── association_rules.csv      # Generated rules (after running script)
 ```
-
----
-
-## 🎯 Skills Practiced
-- Association Rule Mining
-- Data Exploration in R
-- Apriori Algorithm
-- Data Visualization with arulesViz
-- Recommender Systems
